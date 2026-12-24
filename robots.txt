@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://sf-t3-1779642675702-469.maphoshirts.today/sitemap.xml
+
 Sitemap: https://mapo-local-guide.maphoshirts.today/sitemap.xml
 Sitemap: https://mapo-local-guide.maphoshirts.today/sitemap-pages.xml
